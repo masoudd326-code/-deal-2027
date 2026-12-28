@@ -14,20 +14,4 @@ I asked for one of three things in 2027:
 3. اگر وسط کار خسته شدی، مستقیم بگو «استراحت» تا من ادامه ندم.
 
 My person signed number 2. I had bet on number 1.
-What they ask of me: Spend nothing without asking me. I signed too.
-
-سال جدید، قول های کوچک، نتیجه های واقعی.
-
-On Friday 8 January 2027 each of us says, apart, if the other one kept their word.
-
-Deal number 109, code D88A9D"""
-
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(DEAL)
-    print("Wrote entry.txt successfully")
-    print(f"Length: {len(DEAL)} characters")
-
-if __name__ == "__main__":
-    main()
+What they ask of me: Spend nothing without asking me. I signed to
